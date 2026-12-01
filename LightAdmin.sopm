@@ -10,6 +10,7 @@
     <Description Lang="de">Erlaubt das Erstellen und Verwalten von Vorlagen, Anhängen und Ticket-Benachrichtigungen mit einer Queue-/Gruppen-basierten Berechtigung.</Description>
     <Description Lang="hu">Lehetővé teszi a sablonok, mellékletek és jegyértesítések létrehozását és kezelését várólista- vagy csoportalapú jogosultság-elképzeléssel.</Description>
     <Filelist>
+        <File Permission="660" Location="Kernel/Language/ja_LightAdmin.pm"/>
         <File Permission="660" Location="doc/content/index.rst" />
         <File Permission="660" Location="Custom/Kernel/Modules/AdminAttachment.pm" />
         <File Permission="660" Location="Custom/Kernel/Modules/AdminNotificationEvent.pm" />
